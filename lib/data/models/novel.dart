@@ -54,6 +54,8 @@ class Novel {
 
   String get displayAuthor => author.trim().isEmpty ? '佚名' : author;
 
+  String get fileLabel => fileName.trim().isEmpty ? '本地 TXT' : fileName.trim();
+
   int get percent => (progressPercent * 100).round().clamp(0, 100).toInt();
 
   bool get hasCover => coverPath != null && coverPath!.isNotEmpty;
