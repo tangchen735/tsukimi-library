@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- crescent moon -->
+    <path
+        android:fillColor="#A996C9"
+        android:fillType="evenOdd"
+        android:pathData="M55,24a18,18 0,1 0,0 36a18,18 0,1 0,0 -36zM62,27a15,15 0,1 1,0 30a15,15 0,1 1,0 -30z" />
+
+    <!-- little stars -->
+    <path
+        android:fillColor="#D8C9E8"
+        android:pathData="M75,30l1.2,3.1l3.1,1.2l-3.1,1.2l-1.2,3.1l-1.2,-3.1l-3.1,-1.2l3.1,-1.2z" />
+    <path
+        android:fillColor="#EBC9C2"
+        android:pathData="M36,38l0.9,2.3l2.3,0.9l-2.3,0.9l-0.9,2.3l-0.9,-2.3l-2.3,-0.9l2.3,-0.9z" />
+
+    <!-- open book -->
+    <path
+        android:fillColor="#FFFDF9"
+        android:pathData="M27,61c6,-3 16,-3 24,2v21c-8,-5 -18,-5 -24,-2z" />
+    <path
+        android:fillColor="#FDF8F0"
+        android:pathData="M81,61c-6,-3 -16,-3 -24,2v21c8,-5 18,-5 24,-2z" />
+    <path
+        android:fillColor="#D8C9E8"
+        android:pathData="M28,63c6,-2.6 14,-2.4 21,1.8v2.2c-7,-4.2 -15,-4.4 -21,-1.8z" />
+    <path
+        android:fillColor="#D8C9E8"
+        android:pathData="M80,63c-6,-2.6 -14,-2.4 -21,1.8v2.2c7,-4.2 15,-4.4 21,-1.8z" />
+    <path
+        android:fillColor="#A996C9"
+        android:pathData="M52,64h4v20h-4z" />
+
+    <!-- bookmark ribbon -->
+    <path
+        android:fillColor="#EBC9C2"
+        android:pathData="M59,58h7v13l-3.5,-3l-3.5,3z" />
+</vector>

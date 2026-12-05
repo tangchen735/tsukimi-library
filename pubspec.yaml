@@ -1,0 +1,41 @@
+name: tsukimi_library
+description: "月见书斋 —— 完全离线的本地轻小说书架。"
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # 核心依赖（按需求保留）
+  file_picker: ^8.1.7
+  isar: 3.1.0+1
+  isar_flutter_libs: 3.1.0+1
+  video_player: ^2.9.2
+  flutter_animate: ^4.5.2
+  glassmorphism: ^4.0.0
+
+  # 3D 书脊（可选模块）
+  model_viewer_plus: ^1.9.3
+
+  # 本地路径处理
+  path_provider: ^2.1.5
+  path: ^1.9.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/book_spine.glb
