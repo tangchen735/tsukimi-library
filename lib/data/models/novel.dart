@@ -113,7 +113,9 @@ extension NovelQueryWhereSort on QueryBuilder<Novel, Novel, QWhere> {
 
 const NovelSchema = CollectionSchema<Novel>(
   name: r'Novel',
-  id: 7240915893271488931,
+  // Isar's native layer looks collections up by `xxh3_64(name)`.
+  // This must stay in sync with the name above.
+  id: 5475403121629904191,
   properties: {
     r'title': PropertySchema(id: 0, name: r'title', type: IsarType.string),
     r'author': PropertySchema(id: 1, name: r'author', type: IsarType.string),
