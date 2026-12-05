@@ -11,6 +11,15 @@ on:
         options:
           - debug
           - release
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/build-apk.yml"
+      - "lib/**"
+      - "android/**"
+      - "assets/**"
+      - "pubspec.yaml"
 
 permissions:
   contents: read
@@ -21,7 +30,7 @@ concurrency:
 
 jobs:
   build-apk:
-    name: Build ${{ inputs.build_mode }} APK
+    name: Build ${{ inputs.build_mode || 'debug' }} APK
     runs-on: ubuntu-latest
     timeout-minutes: 45
 
@@ -73,7 +82,7 @@ jobs:
       - name: Build APK
         shell: bash
         run: |
-          if [ "${{ inputs.build_mode }}" = "release" ]; then
+          if [ "${{ inputs.build_mode || 'debug' }}" = "release" ]; then
             flutter build apk --release
           else
             flutter build apk --debug
@@ -86,7 +95,7 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v7
         with:
-          name: tsukimi-library-${{ inputs.build_mode }}-apk
+          name: tsukimi-library-${{ inputs.build_mode || 'debug' }}-apk
           path: build/app/outputs/flutter-apk/*.apk
           if-no-files-found: error
           retention-days: 14
